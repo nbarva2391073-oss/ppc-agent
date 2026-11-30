@@ -7,45 +7,29 @@ Traceback (most recent call last):
 TypeError: sequence item 0: expected str instance, dict found
 === COCKPIT SIGNALS USA as_of=today dry=False only=all ===
   ✅ Кампаній 238, груп 249, оголошень 942
-  📡 Звіт adv_sku 2026-11-27..2026-11-28: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
-  ✅ Звіт запрошено: adv_sku 2026-11-27..2026-11-28 (39b31317-e51a-4bcb-b452-a6862d61b889)
-  📡 Звіт placement_daily 2026-11-26..2026-11-28: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
-  ✅ Звіт запрошено: placement_daily 2026-11-26..2026-11-28 (154a0c15-109d-42dc-9b32-b00a6c2d44eb)
-  📡 Звіт targets_daily 2026-11-26..2026-11-28: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
-  ✅ Звіт запрошено: targets_daily 2026-11-26..2026-11-28 (51e58074-171c-4425-834b-424d77774dff)
+  📡 Звіт adv_sku 2026-11-28..2026-11-29: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
+  ✅ Звіт запрошено: adv_sku 2026-11-28..2026-11-29 (3a663612-9bcc-46e9-8842-1848baffd6a4)
+  📡 Звіт placement_daily 2026-11-27..2026-11-29: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
+  ✅ Звіт запрошено: placement_daily 2026-11-27..2026-11-29 (b4661559-a38f-4a5e-8e27-96e97178490c)
+  📡 Звіт targets_daily 2026-11-27..2026-11-29: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
+  ✅ Звіт запрошено: targets_daily 2026-11-27..2026-11-29 (a0c22ad9-a227-4100-b8af-10642391794f)
 
 --- status ---
   ⏳ Очікуємо звіт [0s] (PENDING)...
   ⏳ Очікуємо звіт [30s] (PENDING)...
-  ⏳ Очікуємо звіт [60s] (PENDING)...
-  ⏳ Очікуємо звіт [90s] (PENDING)...
-  ⏳ Очікуємо звіт [120s] (PENDING)...
-  ⏳ Очікуємо звіт [150s] (PENDING)...
-  ⏳ Очікуємо звіт [180s] (PROCESSING)...
-  ⏳ Очікуємо звіт [210s] (PROCESSING)...
-  ⏳ Очікуємо звіт [240s] (PROCESSING)...
-  ⏳ Очікуємо звіт [270s] (PROCESSING)...
-  ⏳ Очікуємо звіт [300s] (PROCESSING)...
-  ⏳ Очікуємо звіт [330s] (PROCESSING)...
-  ⏳ Очікуємо звіт [360s] (PROCESSING)...
-  ⏳ Очікуємо звіт [390s] (PROCESSING)...
-  ⏳ Очікуємо звіт [420s] (PROCESSING)...
-  ⏳ Очікуємо звіт [450s] (PROCESSING)...
-  ⏳ Очікуємо звіт [480s] (PROCESSING)...
-  ✅ Завантажено: 58 рядків
+  ⏳ Очікуємо звіт [60s] (PROCESSING)...
+  ✅ Завантажено: 65 рядків
   ❌ status: sequence item 0: expected str instance, dict found
 
 --- placement ---
-  ✅ Завантажено: 102 рядків
-  ℹ️ Placement Daily: 102 рядків за ['2026-11-26', '2026-11-27', '2026-11-28']
-  ✍️ Placement Daily: (68, 102)
+  ✅ Завантажено: 104 рядків
+  ℹ️ Placement Daily: 104 рядків за ['2026-11-27', '2026-11-28', '2026-11-29']
+  ✍️ Placement Daily: (67, 104)
 
 --- targets ---
-  ✅ Завантажено: 135 рядків
-  ℹ️ SP Targets Daily: 135 рядків (без кліків: 107) за ['2026-11-26', '2026-11-27', '2026-11-28']
-  ✍️ SP Targets Daily: (92, 135)
+  ✅ Завантажено: 139 рядків
+  ℹ️ SP Targets Daily: 139 рядків (без кліків: 108) за ['2026-11-27', '2026-11-28', '2026-11-29']
+  ✍️ SP Targets Daily: (90, 139)
 
 --- bids ---
   ℹ️ Bids: знімок 2026-11-29 (порівняння з 2026-11-21): нижче мінімуму 28, коридор ±30% 42
-❌ Telegram помилка для 403097788: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
-❌ Telegram помилка для 724564293: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
