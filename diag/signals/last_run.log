@@ -7,30 +7,30 @@ Traceback (most recent call last):
 TypeError: sequence item 0: expected str instance, dict found
 === COCKPIT SIGNALS USA as_of=today dry=False only=all ===
   ✅ Кампаній 238, груп 249, оголошень 942
-  📡 Звіт adv_sku 2026-12-04..2026-12-05: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
-  ✅ Звіт запрошено: adv_sku 2026-12-04..2026-12-05 (fb09f194-becf-48fb-b7a8-fedf67f4b4d1)
-  📡 Звіт placement_daily 2026-12-03..2026-12-05: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
-  ✅ Звіт запрошено: placement_daily 2026-12-03..2026-12-05 (af602bb1-29b8-48c5-a5b4-ec8c41e28fa7)
-  📡 Звіт targets_daily 2026-12-03..2026-12-05: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
-  ✅ Звіт запрошено: targets_daily 2026-12-03..2026-12-05 (bed6fd3c-ebf3-434c-b7ca-c1e8b9c5bb4f)
+  📡 Звіт adv_sku 2026-12-06..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
+  ✅ Звіт запрошено: adv_sku 2026-12-06..2026-12-07 (69a3d7d1-4089-4f4b-86c3-94628248a22a)
+  📡 Звіт placement_daily 2026-12-05..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
+  ✅ Звіт запрошено: placement_daily 2026-12-05..2026-12-07 (59a906f6-c576-4cc8-b3fe-545aa6e297c3)
+  📡 Звіт targets_daily 2026-12-05..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
+  ✅ Звіт запрошено: targets_daily 2026-12-05..2026-12-07 (f54262bd-c5ad-497a-8dc5-00933e556bb6)
 
 --- status ---
   ⏳ Очікуємо звіт [0s] (PENDING)...
-  ⏳ Очікуємо звіт [30s] (PENDING)...
-  ✅ Завантажено: 63 рядків
+  ⏳ Очікуємо звіт [30s] (PROCESSING)...
+  ✅ Завантажено: 61 рядків
   ❌ status: sequence item 0: expected str instance, dict found
 
 --- placement ---
-  ⏳ Очікуємо звіт [0s] (PROCESSING)...
-  ⏳ Очікуємо звіт [30s] (PROCESSING)...
-  ✅ Завантажено: 104 рядків
-  ℹ️ Placement Daily: 104 рядків за ['2026-12-03', '2026-12-04', '2026-12-05']
-  ✍️ Placement Daily: (70, 104)
+  ✅ Завантажено: 102 рядків
+  ℹ️ Placement Daily: 102 рядків за ['2026-12-05', '2026-12-06', '2026-12-07']
+  ✍️ Placement Daily: (34, 102)
 
 --- targets ---
-  ✅ Завантажено: 144 рядків
-  ℹ️ SP Targets Daily: 144 рядків (без кліків: 106) за ['2026-12-03', '2026-12-04', '2026-12-05']
-  ✍️ SP Targets Daily: (97, 144)
+  ✅ Завантажено: 136 рядків
+  ℹ️ SP Targets Daily: 136 рядків (без кліків: 103) за ['2026-12-05', '2026-12-06', '2026-12-07']
+  ✍️ SP Targets Daily: (47, 136)
 
 --- bids ---
-  ℹ️ Bids: знімок 2026-12-05 (порівняння з 2026-11-27): нижче мінімуму 909, коридор ±30% 36
+  ℹ️ Bids: знімок 2026-12-07 (порівняння з 2026-11-29): нижче мінімуму 268, коридор ±30% 29
+❌ Telegram помилка для 403097788: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
+❌ Telegram помилка для 724564293: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
