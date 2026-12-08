@@ -8,29 +8,29 @@ TypeError: sequence item 0: expected str instance, dict found
 === COCKPIT SIGNALS USA as_of=today dry=False only=all ===
   ✅ Кампаній 238, груп 249, оголошень 942
   📡 Звіт adv_sku 2026-12-06..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
-  ✅ Звіт запрошено: adv_sku 2026-12-06..2026-12-07 (69a3d7d1-4089-4f4b-86c3-94628248a22a)
+  ✅ Звіт запрошено: adv_sku 2026-12-06..2026-12-07 (a5d7e62e-b96a-49fb-a30e-c18c31ab9558)
   📡 Звіт placement_daily 2026-12-05..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
-  ✅ Звіт запрошено: placement_daily 2026-12-05..2026-12-07 (59a906f6-c576-4cc8-b3fe-545aa6e297c3)
+  ✅ Звіт запрошено: placement_daily 2026-12-05..2026-12-07 (f4452f9c-7672-4e02-af6e-cb18a81b6e9e)
   📡 Звіт targets_daily 2026-12-05..2026-12-07: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
-  ✅ Звіт запрошено: targets_daily 2026-12-05..2026-12-07 (f54262bd-c5ad-497a-8dc5-00933e556bb6)
+  ✅ Звіт запрошено: targets_daily 2026-12-05..2026-12-07 (5792c7d6-c03a-465c-8efd-b4e5d2147b28)
 
 --- status ---
   ⏳ Очікуємо звіт [0s] (PENDING)...
-  ⏳ Очікуємо звіт [30s] (PROCESSING)...
-  ✅ Завантажено: 61 рядків
+  ⏳ Очікуємо звіт [30s] (PENDING)...
+  ⏳ Очікуємо звіт [60s] (PENDING)...
+  ✅ Завантажено: 63 рядків
   ❌ status: sequence item 0: expected str instance, dict found
 
 --- placement ---
-  ✅ Завантажено: 102 рядків
-  ℹ️ Placement Daily: 102 рядків за ['2026-12-05', '2026-12-06', '2026-12-07']
-  ✍️ Placement Daily: (34, 102)
+  ⏳ Очікуємо звіт [0s] (PROCESSING)...
+  ✅ Завантажено: 108 рядків
+  ℹ️ Placement Daily: 108 рядків за ['2026-12-05', '2026-12-06', '2026-12-07']
+  ✍️ Placement Daily: (102, 108)
 
 --- targets ---
-  ✅ Завантажено: 136 рядків
-  ℹ️ SP Targets Daily: 136 рядків (без кліків: 103) за ['2026-12-05', '2026-12-06', '2026-12-07']
-  ✍️ SP Targets Daily: (47, 136)
+  ✅ Завантажено: 145 рядків
+  ℹ️ SP Targets Daily: 145 рядків (без кліків: 110) за ['2026-12-05', '2026-12-06', '2026-12-07']
+  ✍️ SP Targets Daily: (136, 145)
 
 --- bids ---
   ℹ️ Bids: знімок 2026-12-07 (порівняння з 2026-11-29): нижче мінімуму 268, коридор ±30% 29
-❌ Telegram помилка для 403097788: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
-❌ Telegram помилка для 724564293: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
