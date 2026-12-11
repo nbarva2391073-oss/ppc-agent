@@ -7,12 +7,12 @@ Traceback (most recent call last):
 TypeError: sequence item 0: expected str instance, dict found
 === COCKPIT SIGNALS USA as_of=today dry=False only=all ===
   ✅ Кампаній 238, груп 249, оголошень 942
-  📡 Звіт adv_sku 2026-12-08..2026-12-09: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
-  ✅ Звіт запрошено: adv_sku 2026-12-08..2026-12-09 (d21c4a54-d82a-4918-aee5-ede4f2eddd45)
-  📡 Звіт placement_daily 2026-12-07..2026-12-09: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
-  ✅ Звіт запрошено: placement_daily 2026-12-07..2026-12-09 (3724f5a6-4004-4516-845d-eef641509fbd)
-  📡 Звіт targets_daily 2026-12-07..2026-12-09: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
-  ✅ Звіт запрошено: targets_daily 2026-12-07..2026-12-09 (12e4a328-725a-4f63-9c46-bd7a7ecb597e)
+  📡 Звіт adv_sku 2026-12-09..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
+  ✅ Звіт запрошено: adv_sku 2026-12-09..2026-12-10 (e26842f4-3dcb-4fa1-9984-1aeef9db03d5)
+  📡 Звіт placement_daily 2026-12-08..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
+  ✅ Звіт запрошено: placement_daily 2026-12-08..2026-12-10 (6f15d290-9dd5-49db-9c50-e51c1d8c8e7a)
+  📡 Звіт targets_daily 2026-12-08..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
+  ✅ Звіт запрошено: targets_daily 2026-12-08..2026-12-10 (bcb41b74-10fa-4724-bbb4-00bfe0f6ded3)
 
 --- status ---
   ⏳ Очікуємо звіт [0s] (PENDING)...
@@ -27,21 +27,27 @@ TypeError: sequence item 0: expected str instance, dict found
   ⏳ Очікуємо звіт [270s] (PENDING)...
   ⏳ Очікуємо звіт [300s] (PENDING)...
   ⏳ Очікуємо звіт [330s] (PENDING)...
-  ⏳ Очікуємо звіт [360s] (PROCESSING)...
-  ✅ Завантажено: 62 рядків
+  ⏳ Очікуємо звіт [360s] (PENDING)...
+  ⏳ Очікуємо звіт [390s] (PENDING)...
+  ⏳ Очікуємо звіт [420s] (PENDING)...
+  ⏳ Очікуємо звіт [450s] (PENDING)...
+  ⏳ Очікуємо звіт [480s] (PENDING)...
+  ⏳ Очікуємо звіт [510s] (PENDING)...
+  ⏳ Очікуємо звіт [540s] (PENDING)...
+  ⏳ Очікуємо звіт [570s] (PENDING)...
+  ⏳ Очікуємо звіт [600s] (PENDING)...
+  ✅ Завантажено: 63 рядків
   ❌ status: sequence item 0: expected str instance, dict found
 
 --- placement ---
-  ✅ Завантажено: 99 рядків
-  ℹ️ Placement Daily: 99 рядків за ['2026-12-07', '2026-12-08', '2026-12-09']
-  ✍️ Placement Daily: (36, 99)
+  ✅ Завантажено: 98 рядків
+  ℹ️ Placement Daily: 98 рядків за ['2026-12-08', '2026-12-09', '2026-12-10']
+  ✍️ Placement Daily: (63, 98)
 
 --- targets ---
-  ✅ Завантажено: 142 рядків
-  ℹ️ SP Targets Daily: 142 рядків (без кліків: 118) за ['2026-12-07', '2026-12-08', '2026-12-09']
-  ✍️ SP Targets Daily: (51, 142)
+  ✅ Завантажено: 137 рядків
+  ℹ️ SP Targets Daily: 137 рядків (без кліків: 108) за ['2026-12-08', '2026-12-09', '2026-12-10']
+  ✍️ SP Targets Daily: (91, 137)
 
 --- bids ---
   ℹ️ Bids: знімок 2026-12-09 (порівняння з 2026-12-02): нижче мінімуму 1040, коридор ±30% 945
-❌ Telegram помилка для 403097788: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
-❌ Telegram помилка для 724564293: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
