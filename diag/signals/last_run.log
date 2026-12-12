@@ -7,12 +7,12 @@ Traceback (most recent call last):
 TypeError: sequence item 0: expected str instance, dict found
 === COCKPIT SIGNALS USA as_of=today dry=False only=all ===
   ✅ Кампаній 238, груп 249, оголошень 942
-  📡 Звіт adv_sku 2026-12-09..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
-  ✅ Звіт запрошено: adv_sku 2026-12-09..2026-12-10 (e26842f4-3dcb-4fa1-9984-1aeef9db03d5)
-  📡 Звіт placement_daily 2026-12-08..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
-  ✅ Звіт запрошено: placement_daily 2026-12-08..2026-12-10 (6f15d290-9dd5-49db-9c50-e51c1d8c8e7a)
-  📡 Звіт targets_daily 2026-12-08..2026-12-10: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
-  ✅ Звіт запрошено: targets_daily 2026-12-08..2026-12-10 (bcb41b74-10fa-4724-bbb4-00bfe0f6ded3)
+  📡 Звіт adv_sku 2026-12-10..2026-12-11: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","advertisedAsin","advertisedSku","impressions","clicks","cost"],"filters":nul
+  ✅ Звіт запрошено: adv_sku 2026-12-10..2026-12-11 (852a3505-2129-433a-9722-80725caf9f29)
+  📡 Звіт placement_daily 2026-12-09..2026-12-11: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","placementClassification","impressions","clicks","cost","sales7d","purchases7d"],"filters":null,"format
+  ✅ Звіт запрошено: placement_daily 2026-12-09..2026-12-11 (57a39c9a-5067-4b91-a682-64f7d9b3f2ef)
+  📡 Звіт targets_daily 2026-12-09..2026-12-11: 200 {"configuration":{"adProduct":"SPONSORED_PRODUCTS","columns":["date","campaignName","campaignId","adGroupName","adGroupId","keywordId","targeting","keyword","matchType","impressions","clicks","cost","
+  ✅ Звіт запрошено: targets_daily 2026-12-09..2026-12-11 (4c3ffbec-2ede-4bfb-93fd-f26d83352710)
 
 --- status ---
   ⏳ Очікуємо звіт [0s] (PENDING)...
@@ -29,25 +29,22 @@ TypeError: sequence item 0: expected str instance, dict found
   ⏳ Очікуємо звіт [330s] (PENDING)...
   ⏳ Очікуємо звіт [360s] (PENDING)...
   ⏳ Очікуємо звіт [390s] (PENDING)...
-  ⏳ Очікуємо звіт [420s] (PENDING)...
-  ⏳ Очікуємо звіт [450s] (PENDING)...
-  ⏳ Очікуємо звіт [480s] (PENDING)...
-  ⏳ Очікуємо звіт [510s] (PENDING)...
-  ⏳ Очікуємо звіт [540s] (PENDING)...
-  ⏳ Очікуємо звіт [570s] (PENDING)...
-  ⏳ Очікуємо звіт [600s] (PENDING)...
-  ✅ Завантажено: 63 рядків
+  ⏳ Очікуємо звіт [420s] (PROCESSING)...
+  ⏳ Очікуємо звіт [450s] (PROCESSING)...
+  ✅ Завантажено: 62 рядків
   ❌ status: sequence item 0: expected str instance, dict found
 
 --- placement ---
-  ✅ Завантажено: 98 рядків
-  ℹ️ Placement Daily: 98 рядків за ['2026-12-08', '2026-12-09', '2026-12-10']
-  ✍️ Placement Daily: (63, 98)
+  ✅ Завантажено: 95 рядків
+  ℹ️ Placement Daily: 95 рядків за ['2026-12-09', '2026-12-10', '2026-12-11']
+  ✍️ Placement Daily: (63, 95)
 
 --- targets ---
-  ✅ Завантажено: 137 рядків
-  ℹ️ SP Targets Daily: 137 рядків (без кліків: 108) за ['2026-12-08', '2026-12-09', '2026-12-10']
-  ✍️ SP Targets Daily: (91, 137)
+  ✅ Завантажено: 134 рядків
+  ℹ️ SP Targets Daily: 134 рядків (без кліків: 108) за ['2026-12-09', '2026-12-10', '2026-12-11']
+  ✍️ SP Targets Daily: (88, 134)
 
 --- bids ---
-  ℹ️ Bids: знімок 2026-12-09 (порівняння з 2026-12-02): нижче мінімуму 1040, коридор ±30% 945
+  ℹ️ Bids: знімок 2026-12-12 (порівняння з 2026-12-05): нижче мінімуму 945, коридор ±30% 801
+❌ Telegram помилка для 403097788: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
+❌ Telegram помилка для 724564293: 400 Client Error: Bad Request for url: https://api.telegram.org/bot8662704078:AAEFMqfCcUchWzK2VKza-FTIFKPDok240rs/sendMessage
